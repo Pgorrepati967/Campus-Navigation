@@ -1,0 +1,6 @@
+You have been assigned to group P2.3809 for Project 2.
+<<<<<<< HEAD
+Your assigned role for this project is: backend developer
+=======
+Your assigned role for this project is: frontend developer
+>>>>>>> frontend
